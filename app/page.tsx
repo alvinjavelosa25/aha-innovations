@@ -35,6 +35,16 @@ export default function Home() {
       <IdealCustomers />
       <ModernShowcase />
       <EnhancedTestimonials />
+      
+      <section className="py-20 relative">
+        <div className="absolute inset-0 bg-gradient-to-br from-aha-red/3 to-transparent"></div>
+        <div className="container mx-auto px-4 relative z-10">
+          <PricingSectionDemo />
+        </div>
+      </section>
+
+      <FAQSection />
+      <ModernCTA />      
       <ModernFooter />
     </>
   );
